@@ -1,1 +1,1 @@
-Welcome to the MCBP #8594 wiki!
+Welcome to the MCBP &#8594 wiki!
